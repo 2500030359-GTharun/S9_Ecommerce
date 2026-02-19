@@ -1,0 +1,32 @@
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+  /* Removed transform animation as it creates a stacking context that breaks position: sticky */
+  animation: fadeIn 0.8s ease-out;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem 0;
+  animation: fadeIn 1s ease-out;
+}
+
+.footer {
+  background: linear-gradient(to right, var(--primary-color), var(--primary-dark));
+  color: var(--white);
+  padding: 3rem 0;
+  margin-top: auto;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.05);
+}

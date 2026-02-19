@@ -1,0 +1,124 @@
+.header {
+    background: rgba(255, 255, 255, 0.85);
+    /* More transparency for glassmorphism */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    /* Ensure header is always on top */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 800;
+    gap: 0.75rem;
+    letter-spacing: -1px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    /* Gradient Text */
+    background: linear-gradient(135deg, #1e293b 30%, #4f46e5 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.02);
+}
+
+.logo-icon-wrapper {
+    background: linear-gradient(135deg, #4f46e5, #ec4899);
+    padding: 8px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(79, 70, 229, 0.3);
+    color: white;
+    /* Icon color */
+}
+
+.logo-icon {
+    font-size: 1.2rem;
+    color: white;
+    /* Explicitly white */
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+nav ul {
+    gap: 2.5rem;
+}
+
+nav a {
+    font-weight: 600;
+    transition: all 0.3s ease;
+    color: var(--text-color);
+    font-size: 1.05rem;
+    position: relative;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background: var(--gradient-primary);
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.cart-link {
+    position: relative;
+    font-size: 1.4rem;
+    color: var(--text-color);
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: var(--accent-color);
+    color: white;
+    font-size: 0.7rem;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    border: 2px solid white;
+}
+
+.user-menu {
+    gap: 1rem;
+}
+
+.user-name {
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.btn-sm {
+    padding: 6px 14px;
+    font-size: 0.9rem;
+}
+
+.mr-1 {
+    margin-right: 0.5rem;
+}
